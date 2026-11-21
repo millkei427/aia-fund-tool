@@ -2,7 +2,7 @@
 
 Fund distributions: UBS (Lux) Bond Fund – Euro High Yield (EUR)
 基金收益分派：瑞銀歐元高收益債券基金
-Sep 2026 2026年9月
+Oct 2026 2026年10月
 Important Information:
 1. The Fund primarily invests in a diversified portfolio of EUR higher-yielding bonds with lower ratings.
 2. The Fund shall invest at least two-thirds of its assets in debt securities and claims denominated in EUR or provided with an
@@ -33,4 +33,4 @@ correlation risk and volatility risk.
 8. Under extreme market conditions and circumstances, investment in the Fund may potentially result in total loss of
 investment.
 9. In respect of unit classes with “-mdist" in their name, the Fund may at the discretion of the Management Company make
-distributions out of capital or out of gross income. Payment of dividends out of
+distributions out of capital or out of gross income. Payment of dividends out o
