@@ -31,11 +31,12 @@ per unit. Also, a positive distribution yield does not imply a positive return o
 Composition of the Fund Distribution Payment 基金收益分派成分
 JPMorgan Funds – China Equity High Income 摩根基金－中國股票高息基金
 JPMorgan China Equity High Income (mth) – USD 摩根中國股票高息（美元）（每月派息）
-Oct 2026 | 2026 年 10 月
+Nov 2026 | 2026 年 11 月
 除息日 報價貨幣 每單位/股分派收益 期內從可分派收益淨額中支付 (1) 期內從資本中支付
 From net distributable income
 Ex-dividend date Denominated Currency Distribution per unit/share From capital for the period
 for the period (1)
+30.10.26 USD 0.0612 53.9% 46.1%
 30.09.26 USD 0.0637 100.0% 0.0%
 31.08.26 USD 0.0637 100.0% 0.0%
 31.07.26 USD 0.0637 100.0% 0.0%
@@ -46,4 +47,4 @@ for the period (1)
 27.02.26 USD 0.0820 100.0% 0.0%
 30.01.26 USD 0.0820 100.0% 0.0%
 31.12.25 USD 0.0692 100.0% 0.0%
-1) “Net distributable income” means, with respect to distributions from 1 Dec
+1) “Net distributable income” means, with res
